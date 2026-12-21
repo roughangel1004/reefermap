@@ -1,4 +1,6 @@
 
+@font-face{font-family:"ReeferSans";src:url("liberation-sans-regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"ReeferSans";src:url("liberation-sans-bold.woff2") format("woff2");font-weight:700 900;font-style:normal;font-display:swap}
 :root{
  --navy:#0b3b66; --navy-2:#082c4e; --ice:#7fd4ff; --ice-soft:#e8f6ff; --bg:#f6f9fc; --card:#ffffff;
  --ink:#10243a; --muted:#51657a; --line:#d9e6f2; --accent:#0a7cc4; --accent-2:#065f96; --ok:#0f7b4f; --warn:#8a5a00;
@@ -6,7 +8,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+body{margin:0;font-family:"ReeferSans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
 img{max-width:100%}
 a{color:var(--accent-2)}
 a:hover{color:var(--navy)}
